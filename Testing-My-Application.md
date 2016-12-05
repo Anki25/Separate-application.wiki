@@ -17,3 +17,10 @@ org.junit
 
 ##Jar files
 junit4.jar
+
+##Alternatives
+1.SureAssert
+SureAssert has an annotation based mechanism for writing tests. This makes it easy to write the tests, and an Eclipse plug-in means that your incremental builds are incrementally tested.
+
+2.Selenium
+Selenium is a top-down browsers plug in and framework that allows you to record a set of macro-like actions within a browser along with a set of assertions on those actions. 
